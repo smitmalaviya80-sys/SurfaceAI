@@ -1,0 +1,29 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python bytecode & cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables & local secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Testing cache
+.pytest_cache/
+
+# Logs & temporary files
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# OS metadata
+.DS_Store
+Thumbs.db
