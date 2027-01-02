@@ -24,6 +24,12 @@ logs/
 tmp/
 temp/
 
+# Uploaded and processed media files (keep folder placeholders)
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/processed/*
+!storage/processed/.gitkeep
+
 # OS metadata
 .DS_Store
 Thumbs.db
